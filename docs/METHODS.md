@@ -27,8 +27,8 @@ Rules fixed before any factor is tested:
 
 1. **30% out-of-sample, looked at once.** No second look and no retuning after seeing it.
 2. Metrics: RankIC, ICIR, quintile spreads, with a turnover penalty.
-3. **Bonferroni-adjusted** threshold: `t ≥ 2.6` when testing a batch.
-4. **IC decay slope** across horizons: a real signal decays smoothly, while noise does not.
+3. **Batch screen.** The reported cutoff is `t ≥ 2.6`. A Bonferroni test compares each valid p-value with `α / m` for a family of `m` tests. Interpreting this fixed cutoff requires the family size, significance level, degrees of freedom and choice of tails.
+4. **IC decay slope** across horizons: inspect smoothness as a diagnostic. It cannot establish that a signal is real.
 5. **Redundancy**: if two factors correlate above 0.7, keep one.
 
 ## 4. First four factors
