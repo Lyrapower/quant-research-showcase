@@ -1,10 +1,12 @@
-![banner](assets/banner.png)
+# Quant Research · Was the entry price realistic?
 
-# Quant Research Platform — Showcase
+The first research card suggested **$1.04**. The quoted mid at publication was **about $0.93**. That 12% gap is why the ledger records the price when a signal goes out.
 
-The research layer of a live, real-money options trading system: it discovers, tests and retires equity and options signals with point-in-time discipline. This repository is a **showcase**: it documents the design, the gates and real outputs. The engine source is private.
+[![Historical option entry compared with the publication mid](docs/walkthrough.gif)](docs/SAMPLE_OUTPUT.md)
 
-**Live with real capital.** The trading system this layer feeds places real orders with my own money every market day. Research and execution are kept apart: this layer has no order routing of its own, and every published signal is also settled against real market quotes in a shadow ledger, so research is graded separately from execution.
+[Inspect the sample](docs/SAMPLE_OUTPUT.md) · [Read the methodology](docs/METHODS.md) · [Explore the architecture](docs/ARCHITECTURE.md)
+
+This public case study covers factor evaluation and shadow settlement. The engine is private. The quoted mid does not establish a fill or a return.
 
 ## What it does
 
